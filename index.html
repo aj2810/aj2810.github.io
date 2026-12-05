@@ -75,6 +75,9 @@
     .focus-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid rgba(255,255,255,.14); padding-top: 11px; color: #e6eee9; font-size: .9rem; }
     .focus-item span:last-child { color: #9cb8ad; font-size: .76rem; }
     section { padding: 68px 0; }
+    section[id] { scroll-margin-top: 92px; }
+    .contact-band .contact-email { margin-top: 10px; font-size: .86rem; }
+    .contact-band .contact-email a { color: #d7e7df; text-decoration: underline; text-underline-offset: 3px; }
     .section-head { display: flex; justify-content: space-between; align-items: end; gap: 25px; margin-bottom: 28px; }
     .section-kicker { color: var(--accent); font-weight: 800; text-transform: uppercase; font-size: .72rem; letter-spacing: .15em; }
     h2.section-title { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.08; letter-spacing: -.06em; margin: 9px 0 0; }
@@ -180,7 +183,7 @@
           <p class="role-line">Data &amp; BI&nbsp; · &nbsp;IT / Application Support&nbsp; · &nbsp;AI Operations</p>
           <div class="cta-row">
             <a class="btn btn-primary" href="#projects">Explore projects <span aria-hidden="true">&nbsp;↘</span></a>
-            <a class="btn btn-secondary" href="mailto:ajinkyagirase8@gmail.com">Get in touch</a>
+            <a class="btn btn-secondary" href="#contact">Get in touch <span aria-hidden="true">&nbsp;↘</span></a>
           </div>
         </div>
         <aside class="hero-card" aria-label="Professional focus">
@@ -353,6 +356,7 @@
           <div>
             <h2>Let's connect.</h2>
             <p>Open to entry-level opportunities in Data &amp; BI, IT / Application Support and selected AI Operations roles.</p>
+            <p class="contact-email"><a href="mailto:ajinkyagirase8@gmail.com">ajinkyagirase8@gmail.com</a></p>
           </div>
           <a class="btn" href="mailto:ajinkyagirase8@gmail.com">Email me ↗</a>
         </div>
