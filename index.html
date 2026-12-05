@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f5">
+  <meta name="description" content="Ajinkya Girase — Computer Science postgraduate building practical projects in business intelligence, IT service operations and data-driven workflows.">
+  <meta property="og:title" content="Ajinkya Girase | Portfolio">
+  <meta property="og:description" content="Data & BI · IT / Application Support · AI Operations">
+  <meta property="og:type" content="website">
+  <title>Ajinkya Girase | Portfolio</title>
+  <style>
+    :root {
+      --bg: #f7f8f5;
+      --paper: #ffffff;
+      --ink: #182421;
+      --muted: #64716c;
+      --line: #e2e8e3;
+      --accent: #167c68;
+      --accent-dark: #0d5b4c;
+      --mint: #e6f2ed;
+      --sand: #f1eee4;
+      --shadow: 0 18px 50px rgba(27, 49, 41, .08);
+      --radius: 22px;
+      --max: 1100px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #79b9a7; outline-offset: 3px; }
+    .wrap { width: min(var(--max), calc(100% - 44px)); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(247, 248, 245, .9);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(226, 232, 227, .85);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 24px; }
+    .brand { text-decoration: none; font-weight: 800; letter-spacing: -.04em; font-size: 1.08rem; }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; align-items: center; gap: 26px; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: .91rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--accent-dark); }
+    .nav-links .contact-link { color: white; background: var(--ink); padding: 10px 16px; border-radius: 999px; }
+    .hero { padding: 94px 0 76px; }
+    .hero-grid { display: grid; grid-template-columns: 1.45fr .8fr; align-items: center; gap: 60px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--accent-dark); background: var(--mint); padding: 7px 13px; border-radius: 999px; font-size: .8rem; font-weight: 750; letter-spacing: .03em; }
+    .dot { width: 7px; height: 7px; background: #299879; border-radius: 50%; box-shadow: 0 0 0 4px rgba(41, 152, 121, .12); }
+    h1 { margin: 22px 0 16px; font-size: clamp(3rem, 7vw, 5.55rem); line-height: .98; letter-spacing: -.075em; font-weight: 820; }
+    h1 .accent { color: var(--accent); }
+    .hero-copy { max-width: 670px; color: #52615b; font-size: clamp(1.06rem, 2vw, 1.23rem); line-height: 1.75; margin: 0; }
+    .role-line { margin: 21px 0 0; font-size: .96rem; color: var(--ink); font-weight: 700; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 29px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; border-radius: 999px; padding: 12px 19px; font-weight: 750; font-size: .91rem; transition: transform .2s, box-shadow .2s, background .2s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--accent); color: white; box-shadow: 0 8px 22px rgba(22, 124, 104, .2); }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-secondary { color: var(--ink); border: 1px solid var(--line); background: var(--paper); }
+    .hero-card {
+      background: var(--ink); color: #f7faf7; border-radius: 28px; padding: 29px;
+      box-shadow: var(--shadow); position: relative; overflow: hidden;
+    }
+    .hero-card:after { content: ""; position: absolute; width: 190px; height: 190px; border-radius: 50%; background: rgba(46, 160, 126, .22); right: -70px; top: -70px; }
+    .card-kicker { position: relative; z-index: 1; color: #a8c9bc; text-transform: uppercase; letter-spacing: .15em; font-size: .7rem; font-weight: 800; }
+    .hero-card h2 { position: relative; z-index: 1; font-size: 1.55rem; letter-spacing: -.04em; line-height: 1.2; margin: 13px 0 22px; }
+    .focus-list { position: relative; z-index: 1; display: grid; gap: 11px; }
+    .focus-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid rgba(255,255,255,.14); padding-top: 11px; color: #e6eee9; font-size: .9rem; }
+    .focus-item span:last-child { color: #9cb8ad; font-size: .76rem; }
+    section { padding: 68px 0; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 25px; margin-bottom: 28px; }
+    .section-kicker { color: var(--accent); font-weight: 800; text-transform: uppercase; font-size: .72rem; letter-spacing: .15em; }
+    h2.section-title { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.08; letter-spacing: -.06em; margin: 9px 0 0; }
+    .section-note { color: var(--muted); max-width: 420px; margin: 0; font-size: .94rem; }
+    .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .project {
+      background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+      overflow: hidden; box-shadow: 0 8px 28px rgba(27,49,41,.035);
+    }
+    .project-visual { min-height: 235px; background: #eaf1ed; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .project-visual img { width: 100%; height: 100%; min-height: 235px; object-fit: cover; object-position: top; display: block; }
+    .workflow-visual { width: 100%; min-height: 235px; padding: 28px; background: linear-gradient(135deg, #142d29, #205849); color: #eff8f3; display: flex; flex-direction: column; justify-content: center; }
+    .workflow-title { font-size: .75rem; letter-spacing: .15em; text-transform: uppercase; color: #a8d3c0; font-weight: 800; }
+    .workflow-flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 22px; }
+    .workflow-step { padding: 9px 12px; border: 1px solid rgba(255,255,255,.24); background: rgba(255,255,255,.08); border-radius: 10px; font-size: .78rem; font-weight: 700; }
+    .workflow-arrow { color: #9acdb8; font-weight: 800; }
+    .project-body { padding: 25px 25px 24px; }
+    .project-meta { color: var(--accent); text-transform: uppercase; font-size: .7rem; font-weight: 850; letter-spacing: .13em; }
+    .project h3 { margin: 8px 0 8px; font-size: 1.45rem; line-height: 1.2; letter-spacing: -.045em; }
+    .project-desc { margin: 0; color: var(--muted); font-size: .93rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 17px 0 18px; }
+    .tag { background: #f0f4f1; color: #476057; padding: 5px 9px; border-radius: 999px; font-size: .72rem; font-weight: 750; }
+    .project-points { margin: 0 0 20px; padding-left: 18px; color: #46554e; font-size: .88rem; }
+    .project-points li { margin: 6px 0; }
+    .project-links { display: flex; flex-wrap: wrap; gap: 16px; }
+    .text-link { color: var(--accent-dark); text-decoration: none; font-size: .88rem; font-weight: 800; }
+    .text-link:hover { text-decoration: underline; }
+    .disclaimer { background: #f5f3eb; border-left: 3px solid #b7a66a; padding: 11px 14px; color: #66604b; font-size: .77rem; border-radius: 0 10px 10px 0; margin-top: 18px; }
+    .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 24px; }
+    .panel { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 27px; }
+    .panel h3 { font-size: 1.15rem; margin: 0 0 13px; letter-spacing: -.025em; }
+    .panel p { color: var(--muted); margin: 0; font-size: .93rem; }
+    .skill-group { margin-top: 17px; }
+    .skill-group:first-of-type { margin-top: 0; }
+    .skill-label { font-size: .76rem; color: var(--muted); font-weight: 800; margin-bottom: 8px; text-transform: uppercase; letter-spacing: .08em; }
+    .skill-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+    .skill-chips span { background: var(--mint); color: #315c4e; border-radius: 8px; padding: 6px 10px; font-size: .78rem; font-weight: 700; }
+    .timeline { display: grid; gap: 15px; }
+    .timeline-item { border-left: 2px solid #c8ded4; padding: 0 0 3px 17px; }
+    .timeline-item .date { color: var(--accent); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 850; }
+    .timeline-item h4 { margin: 4px 0 4px; font-size: .99rem; }
+    .timeline-item p { margin: 0; color: var(--muted); font-size: .86rem; }
+    .education { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
+    .education-item { background: #f6f8f5; border-radius: 13px; padding: 14px; }
+    .education-item strong { display: block; font-size: .88rem; }
+    .education-item span { color: var(--muted); font-size: .78rem; }
+    .beyond { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .beyond-card { background: var(--sand); border-radius: var(--radius); padding: 23px; }
+    .beyond-card h3 { margin: 0 0 8px; font-size: 1.07rem; }
+    .beyond-card p { margin: 0; color: #69685e; font-size: .88rem; }
+    .contact-band { background: var(--ink); color: white; padding: 42px; border-radius: 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .contact-band h2 { margin: 0 0 8px; font-size: clamp(1.8rem, 4vw, 2.7rem); letter-spacing: -.055em; }
+    .contact-band p { color: #c0d0c9; margin: 0; font-size: .92rem; }
+    .contact-band .btn { background: #b9e1d1; color: #173a30; white-space: nowrap; }
+    footer { padding: 27px 0 35px; color: #7a8781; font-size: .78rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 20px; }
+    @media (max-width: 820px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 35px; }
+      .hero { padding: 70px 0 55px; }
+      .hero-card { max-width: 560px; }
+      .projects, .about-grid { grid-template-columns: 1fr; }
+      .section-head { align-items: start; flex-direction: column; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: min(var(--max), calc(100% - 30px)); }
+      .nav { min-height: 64px; }
+      .nav-links { gap: 12px; }
+      .nav-links a { font-size: .78rem; }
+      .nav-links a:nth-child(2), .nav-links a:nth-child(3) { display: none; }
+      .nav-links .contact-link { padding: 8px 12px; }
+      h1 { font-size: clamp(2.85rem, 15vw, 4.2rem); }
+      section { padding: 52px 0; }
+      .project-body, .panel { padding: 21px; }
+      .beyond, .education { grid-template-columns: 1fr; }
+      .contact-band { padding: 27px; align-items: start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *:before, *:after { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">AJ<span>.</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a class="contact-link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Open to entry-level opportunities</div>
+          <h1>Ajinkya<br><span class="accent">Girase.</span></h1>
+          <p class="hero-copy">Computer Science postgraduate building practical solutions across business reporting, service-desk workflows and data-driven operations.</p>
+          <p class="role-line">Data &amp; BI&nbsp; · &nbsp;IT / Application Support&nbsp; · &nbsp;AI Operations</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#projects">Explore projects <span aria-hidden="true">&nbsp;↘</span></a>
+            <a class="btn btn-secondary" href="mailto:ajinkyagirase8@gmail.com">Get in touch</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Professional focus">
+          <div class="card-kicker">What I focus on</div>
+          <h2>Turning operational needs into clear, usable tools.</h2>
+          <div class="focus-list">
+            <div class="focus-item"><span>Business reporting &amp; insights</span><span>DATA</span></div>
+            <div class="focus-item"><span>Application &amp; service operations</span><span>IT OPS</span></div>
+            <div class="focus-item"><span>AI-enabled workflows &amp; support</span><span>AI OPS</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Selected work</div>
+            <h2 class="section-title">Projects built to be explored.</h2>
+          </div>
+          <p class="section-note">Two hands-on portfolio projects demonstrating reporting, data handling, application workflows and operational thinking.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <div class="project-visual">
+              <img src="https://raw.githubusercontent.com/aj2810/operations-mis-business-intelligence/main/screenshots/03_PowerBI_Executive_Overview.png" alt="Power BI Executive Overview dashboard from the Operations MIS project" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Data analytics · Business intelligence</div>
+              <h3>Operations MIS &amp; Business Performance Intelligence</h3>
+              <p class="project-desc">An end-to-end reporting workflow built on a synthetic dataset for a fictional customer operations centre.</p>
+              <div class="tags"><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">SQLite</span></div>
+              <ul class="project-points">
+                <li>Cleaned 1,012 raw records into a validated 1,000-record dataset.</li>
+                <li>Created an Excel MIS workbook and a two-page interactive Power BI report.</li>
+                <li>Used SQL and SQLite to analyse team, agent, shift, SLA and service KPIs.</li>
+              </ul>
+              <div class="project-links">
+                <a class="text-link" href="https://github.com/aj2810/operations-mis-business-intelligence" target="_blank" rel="noopener noreferrer">Explore repository ↗</a>
+              </div>
+              <div class="disclaimer">Synthetic portfolio dataset; not a real employer or production MIS deployment.</div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-visual">
+              <div class="workflow-visual">
+                <div class="workflow-title">EnterpriseDesk · Ticket lifecycle</div>
+                <div class="workflow-flow" aria-label="Ticket workflow: create, assign, escalate, resolve">
+                  <span class="workflow-step">Create</span><span class="workflow-arrow">→</span>
+                  <span class="workflow-step">Assign</span><span class="workflow-arrow">→</span>
+                  <span class="workflow-step">Escalate</span><span class="workflow-arrow">→</span>
+                  <span class="workflow-step">Resolve</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">IT operations · Application support</div>
+              <h3>EnterpriseDesk — Service Desk &amp; SLA Simulator</h3>
+              <p class="project-desc">A Python web application simulating incident and service-request workflows, agent assignment, escalation and SLA deadline monitoring.</p>
+              <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">SQLite</span><span class="tag">SQL</span><span class="tag">Pandas</span></div>
+              <ul class="project-points">
+                <li>Ticket creation, assignment, status updates and ticket history.</li>
+                <li>L1-to-L2 / L2-to-L3 escalation with recorded assignment history.</li>
+                <li>Priority-based response and resolution deadlines with breach indicators.</li>
+              </ul>
+              <div class="project-links">
+                <a class="text-link" href="https://enterprise-it-service-desk-sla-management-fosasyakckqyehq4psgu.streamlit.app/" target="_blank" rel="noopener noreferrer">Launch live demo ↗</a>
+                <a class="text-link" href="https://github.com/aj2810/enterprise-it-service-desk-sla-management" target="_blank" rel="noopener noreferrer">View source ↗</a>
+              </div>
+              <div class="disclaimer">Portfolio simulator with simplified SLA rules; not a production ITSM platform.</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">About &amp; toolkit</div>
+            <h2 class="section-title">Grounded in practical learning.</h2>
+          </div>
+          <p class="section-note">I value clear documentation, structured problem-solving and work that can be demonstrated rather than just described.</p>
+        </div>
+        <div class="about-grid">
+          <div class="panel">
+            <h3>A little about me</h3>
+            <p>I hold postgraduate and undergraduate degrees in Computer Science. My recent independent projects have focused on business intelligence and IT service operations. I am looking to contribute in an entry-level role while continuing to strengthen my technical depth through hands-on work.</p>
+            <div class="education">
+              <div class="education-item"><strong>M.Sc. Computer Science</strong><span>University of Mumbai · 2023</span></div>
+              <div class="education-item"><strong>B.Sc. Computer Science</strong><span>MIT-WPU, Pune · 2021</span></div>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>Technical toolkit</h3>
+            <div class="skill-group">
+              <div class="skill-label">Data &amp; reporting</div>
+              <div class="skill-chips"><span>Excel</span><span>Power BI</span><span>SQL</span></div>
+            </div>
+            <div class="skill-group">
+              <div class="skill-label">Programming &amp; data</div>
+              <div class="skill-chips"><span>Python</span><span>Pandas</span></div>
+            </div>
+            <div class="skill-group">
+              <div class="skill-label">Application &amp; database</div>
+              <div class="skill-chips"><span>Streamlit</span><span>SQLite</span></div>
+            </div>
+            <div class="skill-group">
+              <div class="skill-label">Tools</div>
+              <div class="skill-chips"><span>Git</span><span>GitHub</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Experience &amp; academic work</div>
+            <h2 class="section-title">Learning through doing.</h2>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="date">March–April 2023</div>
+              <h4>Cognifront, Nashik — Web Development Internship</h4>
+              <p>Completed practical assignments covering HTML, CSS, Bootstrap, JavaScript, PHP, JSON and database CRUD operations. As an internship assignment, supported a two-day hands-on robotics workshop at SNJB College of Engineering, Chandwad (10–11 March 2023), assisting with demonstrations and student activities.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="date">2022–2023 · Collaborative M.Sc. project</div>
+              <h4>Autonomous Navigation through an Aerial Robot</h4>
+              <p>Contributed primarily to project documentation covering system objectives, hardware components, architecture, assembly and testing. Also assisted with physical assembly and implementation activities under a teammate’s technical guidance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="beyond">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Beyond technology</div>
+            <h2 class="section-title">Teamwork, discipline &amp; consistency.</h2>
+          </div>
+        </div>
+        <div class="beyond">
+          <div class="beyond-card">
+            <h3>Competitive Swimming</h3>
+            <p>Achieved All India Rank 8 at the Navy Day Open Sea Swimming event (Western Naval Command) and won a relay event with a four-member team at the 24th IIT Bombay Open State-Level Swimming Gala.</p>
+          </div>
+          <div class="beyond-card">
+            <h3>National Cadet Corps</h3>
+            <p>Served as Event Head for MIT-NCC Troop activities, supporting community initiatives and programmes for Cipla cancer patients and Nivara Old-Age Home, and coordinating blood-donation camp activities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-band">
+          <div>
+            <h2>Let's connect.</h2>
+            <p>Open to entry-level opportunities in Data &amp; BI, IT / Application Support and selected AI Operations roles.</p>
+          </div>
+          <a class="btn" href="mailto:ajinkyagirase8@gmail.com">Email me ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Ajinkya Girase</span>
+      <span><a href="https://github.com/aj2810" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/ajinkya-girase/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="mailto:ajinkyagirase8@gmail.com">Email</a></span>
+    </div>
+  </footer>
+</body>
+</html>
