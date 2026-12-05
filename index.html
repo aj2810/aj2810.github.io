@@ -139,9 +139,9 @@
     .beyond-card p { margin: 0; color: #69685e; font-size: .88rem; }
     .contact-band { background: var(--ink); color: white; padding: 42px; border-radius: 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .contact-band h2 { margin: 0 0 8px; font-size: clamp(1.8rem, 4vw, 2.7rem); letter-spacing: -.055em; }
-    .contact-band p { color: #c0d0c9; margin: 0; font-size: .92rem; }
+    .contact-band p { color: #c0d0c9; margin: 0; font-size: .92rem; text-wrap: balance; }
     .contact-band .btn { background: #b9e1d1; color: #173a30; white-space: nowrap; }
-    .contact-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+    .contact-actions { display: flex; flex-wrap: nowrap; flex-shrink: 0; gap: 10px; justify-content: flex-end; }
     .contact-band .btn.btn-ghost { background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, .38); }
     .contact-band .btn.btn-ghost:hover { background: rgba(255, 255, 255, .1); }
     footer { padding: 27px 0 35px; color: #7a8781; font-size: .78rem; }
@@ -152,6 +152,8 @@
       .hero-card { max-width: 560px; }
       .projects, .about-grid { grid-template-columns: 1fr; }
       .section-head { align-items: start; flex-direction: column; }
+      .contact-band { align-items: flex-start; flex-direction: column; }
+      .contact-actions { flex-wrap: wrap; justify-content: flex-start; }
     }
     @media (max-width: 560px) {
       .wrap { width: min(var(--max), calc(100% - 30px)); }
